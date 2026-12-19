@@ -321,7 +321,6 @@ h1 span{font-size:.54em}
 .fold-rationale{margin:1.25em 0 0;padding:.45em 0;color:var(--sea);font-size:1rem;font-weight:700;background:none;border:0}
 .reading .paper:hover>span,.return:hover,.fold-rationale:hover{text-decoration:underline;text-underline-offset:.21em}
 @media(max-width:680px){.rationale-body{font-size:1.1rem;line-height:1.6}#rationale summary{gap:.5rem}.reading ol{font-size:1rem}.reading .paper{max-width:100%}.reading .return{display:none}.reading li:target .return{display:block;position:static;transform:none;width:fit-content}.rationale-body .note{padding-inline:.36em}}
-@media(max-width:400px){#rationale summary>span+span b{display:none}}
 @media print{#more.extra{display:block!important}#more .extraheading,#more .docs>:not(#rationale),#rationale .resource span+span,.reading .return,.fold-rationale{display:none!important}#rationale,.reading{break-inside:auto}.rationale-body{max-width:none;font-size:12pt;line-height:1.48}#rationale summary,.reading h3{break-after:avoid}.rationale-body p{orphans:3;widows:3}.reading li{break-inside:avoid}.reading ol{font-size:10pt}}
 </style>
 <style id="school-style">
@@ -370,7 +369,7 @@ h1 span{font-size:.54em}
  .school-stages td+td{border:0}
  .school-label{display:block;color:var(--sea);font-weight:700;font-size:1rem;margin-bottom:.15em}
 }
-@media screen and (max-width:400px){:is(#executive,#schools,#municipalities,#partnerships) summary>span+span b{display:none}}
+@media screen and (max-width:400px){#more .resource>span+span b{position:absolute;inline-size:1px;block-size:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}}
 @media print{
  #contact{background:white;color:var(--ink);border-top:1px solid var(--line)}
  #contact a,#contact svg{color:var(--ink)}
@@ -409,7 +408,6 @@ h1 span{font-size:.54em}
 #executive .brief-source strong{margin-inline-end:.35em}
 #executive .executive-body p strong{color:var(--sea)}
 #executive summary{gap:.45rem}
-@media screen and (max-width:470px){#executive summary>span+span b{display:none}}
 @media print{
  #more .docs>#executive{display:block!important;break-before:page;break-after:page;break-inside:auto}
  #executive .brief-pdf,#executive .close-schools,#executive summary>span+span{display:none!important}
@@ -703,7 +701,7 @@ h1 span{font-size:.54em}
 <span class="veil"></span>
 <span class="movietitle"><span>קליפ החזון</span><b>קופץ מהמיטה</b></span>
 <span class="play"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4.7c0-.86.95-1.34 1.65-.9l11.1 7.3a1.07 1.07 0 0 1 0 1.8l-11.1 7.3c-.7.45-1.65-.03-1.65-.9Z" fill="currentColor" stroke="none"/></svg></span>
-<span class="duration" dir="ltr"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6.5v5.6l3.6 1.9"/></svg>03:28</span>
+<span class="duration" dir="ltr"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6.5v5.6l3.6 1.9"/></svg>03:30</span>
 </button>
 <div id="film-player" hidden></div>
 <template id="film-embed"><iframe title="קופץ מהמיטה — קליפ החזון של מודל הא״ב" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen src="https://player.vimeo.com/video/1224882290?h=5bce9df86d&amp;playsinline=1&amp;title=0&amp;byline=0&amp;portrait=0&amp;vimeo_logo=0&amp;badge=0&amp;autoplay=1"></iframe></template>
@@ -878,7 +876,7 @@ h1 span{font-size:.54em}
 <section id="more" class="wrap space extra" aria-labelledby="morehead">
 <div class="extraheading"><h2 id="morehead">לעיון נוסף</h2></div>
 <div class="docs">
-<button class="resource" id="open-hab-chart" type="button" aria-haspopup="dialog" aria-controls="hab-chart"><span>תרשים המודל המלא</span><span>לצפייה ולהורדה <svg class="icon resource-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><g class="glass"><circle cx="10" cy="10" r="7.2"/><path d="M15.4 15.4 21.4 21.4"/><path d="M10 6.5v7M6.5 10h7"/></g></svg></span></button>
+<button class="resource" id="open-hab-chart" type="button" aria-haspopup="dialog" aria-controls="hab-chart"><span>תרשים המודל המלא</span><span><b>לצפייה ולהורדה</b><svg class="icon resource-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><g class="glass"><circle cx="10" cy="10" r="7.2"/><path d="M15.4 15.4 21.4 21.4"/><path d="M10 6.5v7M6.5 10h7"/></g></svg></span></button>
 <details id="executive">
 <summary class="resource" id="read-executive"><span>תקציר מנהלים</span><span><b class="show-schools">לקריאה ולהורדה</b><b class="hide-schools">סגירה</b><svg class="icon resource-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><g class="glass"><circle cx="10" cy="10" r="7.2"/><path d="M15.4 15.4 21.4 21.4"/><path d="M10 6.5v7M6.5 10h7"/></g><path class="resource-close" d="M5.5 5.5l13 13m0-13-13 13"/></svg></span></summary>
 <div class="rationale-body executive-body">
